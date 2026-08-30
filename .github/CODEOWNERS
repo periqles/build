@@ -267,9 +267,7 @@ config/kernel/linux-uefidt-*.config		@amazingfate
 config/kernel/linux-xpressreal-t3-*.config		@wei633
 patch/atf/atf-arm64/		@igorpecovnik @rpardini
 patch/atf/atf-cix-p1/		@HeyMeco
-patch/atf/atf-imx8/		@schmiedelm
 patch/atf/atf-imx8ulp/		@govindsi
-patch/atf/atf-imx93/		@schmiedelm
 patch/atf/atf-k3-beagle/		@Grippy98
 patch/atf/atf-k3/		@Grippy98 @glneo @jonaswood01
 patch/atf/atf-ls1046a/		@tomazzaman
@@ -287,6 +285,7 @@ patch/atf/atf-sm8750/		@SuperKali @kasimling
 patch/atf/atf-spacemit-k3/		@pyavitz
 patch/atf/atf-spacemit/		@pyavitz @sven-ola
 patch/atf/atf-sunxi64/		@JohnTheCoolingFan @TallGuy74 @The-going @alexl83 @alnahian2011 @deece @devdotnetorg @igorpecovnik @juanesf @juliovendramini @lexfrei @pyavitz @schwar3kat @sicXnull
+patch/atf/atf-tq/		@schmiedelm
 patch/atf/atf-uefidt/		@amazingfate
 patch/kernel/archive/cix-*/		@HeyMeco
 patch/kernel/archive/genio-*/		@HeyMeco
